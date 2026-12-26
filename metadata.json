@@ -1,0 +1,6 @@
+{
+  "name": "Sesli Not",
+  "description": "Çevrimdışı sesli not kaydı ve hızlı sesli hatırlatıcı panosu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
